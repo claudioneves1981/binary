@@ -14,4 +14,19 @@ def addBinary(a: str, b:str) -> str:
 
     return "".join(reversed(result))
 
-print(addBinary("1002","3"))
+#print(addBinary("1002","3"))
+
+def convertBinary(a: int):
+
+    temp = a % 2
+    divide = a
+    binary = []
+    while(divide >= 1):
+        temp = divide % 2
+        binary.append(str(temp))
+        divide //=2
+
+    return "".join(reversed(binary))
+
+
+print(convertBinary(31))
